@@ -22,7 +22,7 @@
 animal_1 = "Cat" ## string
 animal_2 = "Tiger" ## string
 animal_3 = "Lion" ## string
-num_1 = 30 
+num_1 = 30 ## integer 
 print(animal_1)
 print(num_1)
 
