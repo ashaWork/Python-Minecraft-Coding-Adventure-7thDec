@@ -80,6 +80,9 @@ def Sub(num1,num2):
 
 Sub(3,4)
 Sub(36,4)
+Sub(6,4)
+Sub(86,4)
+Sub(16,4)
 
 
 
