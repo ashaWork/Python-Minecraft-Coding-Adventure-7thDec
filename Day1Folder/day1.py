@@ -32,6 +32,7 @@ print(ans)
 ans = 1-1
 print(ans) 
 ans= 1*1
+print(ans) 
 ans = 10/2 
 print(ans)
 
