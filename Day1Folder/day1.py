@@ -70,9 +70,9 @@ print("I like to eat " + food)
 # Task 6:
 
 
-def addition():
-    num1 = 3
-    num2 = 4
+def addition(num1,num2):
+    # num1 = 3
+    # num2 = 4
     print(num1 + num2)
 
 addition()
