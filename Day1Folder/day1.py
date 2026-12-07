@@ -45,7 +45,7 @@ string2 = "World"
 
 print(string1 + " "+ string2 + " " + "Python")
 
-name = "sara"
+name = "John"
 food = "banana"
 
 print("My name is" + " " + name )
