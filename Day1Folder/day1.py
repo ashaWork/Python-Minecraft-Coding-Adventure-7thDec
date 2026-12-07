@@ -22,6 +22,7 @@
 animal_1 = "Cat" ## string
 animal_2 = "Tiger" ## string
 animal_3 = "Lion" ## string
+
 print(animal_1)
 
 
