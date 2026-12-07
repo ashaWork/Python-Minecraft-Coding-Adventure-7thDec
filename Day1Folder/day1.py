@@ -25,7 +25,7 @@ animal_3 = "Lion" ## string
 num_1 = 30 ## integer 
 print(animal_1)
 print(num_1)
-
+animal_1 = "Dino"
 ans = 1+1 
 ans = 1-1
 ans= 1*1
