@@ -56,13 +56,13 @@ print("I like to eat " + food)
 ########################################################################
 # Task 5:
 
-def intro():
-    print("Good morning, everyone") 
-    print("My name: asha")
-    print("im actually,--> digipen ")
-    print("save it up? ")
+# def intro():
+#     print("Good morning, everyone") 
+#     print("My name: asha")
+#     print("im actually,--> digipen ")
+#     print("save it up? ")
 
-intro()
+# intro()
 
 
 
