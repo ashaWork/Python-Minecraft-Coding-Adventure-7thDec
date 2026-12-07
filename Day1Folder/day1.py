@@ -20,9 +20,9 @@ print("save it up? ")
 ########################################################################
 # Task 3:
 animal_1 = "Cat" ## string
-animal_2 = "Tiger"
-animal_3 = "Lion"
-
+animal_2 = "Tiger" ## string
+animal_3 = "Lion" ## string
+print(animal)
 
 
 
