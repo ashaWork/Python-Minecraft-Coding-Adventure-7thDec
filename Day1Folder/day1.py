@@ -48,7 +48,7 @@ print(string1 + " "+ string2 + " " + "Python")
 name = "Tom"
 food = "banana"
 
-print("My name is")
+print("My name is" + " " + name )
 
 
 ########################################################################
