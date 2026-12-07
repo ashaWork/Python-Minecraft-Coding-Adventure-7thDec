@@ -7,6 +7,8 @@ print("hello from day1")
 
 print("Good morning, everyone")
 
+print("")
+
 
 ########################################################################
 # Task 2:
