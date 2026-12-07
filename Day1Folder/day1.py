@@ -8,7 +8,7 @@ print("hello from day1")
 print("Good morning, everyone")
 
 print("My name: asha")
-print("im actually, ")
+print("im actually,--> digipen ")
 
 
 ########################################################################
