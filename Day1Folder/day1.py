@@ -19,22 +19,22 @@
 
 ########################################################################
 # Task 3:
-animal_1 = "Cat" ## string
-animal_2 = "Tiger" ## string
-animal_3 = "Lion" ## string
-num_1 = 30 ## integer 
-print(animal_1)
-print(num_1)
-animal_1 = "Dino"
-print(animal_1)
-ans = 1+1
-print(ans) 
-ans = 1-1
-print(ans) 
-ans= 1*1
-print(ans) 
-ans = 10/2 
-print(ans)
+# animal_1 = "Cat" ## string
+# animal_2 = "Tiger" ## string
+# animal_3 = "Lion" ## string
+# num_1 = 30 ## integer 
+# print(animal_1)
+# print(num_1)
+# animal_1 = "Dino"
+# print(animal_1)
+# ans = 1+1
+# print(ans) 
+# ans = 1-1
+# print(ans) 
+# ans= 1*1
+# print(ans) 
+# ans = 10/2 
+# print(ans)
 
 
 ########################################################################
