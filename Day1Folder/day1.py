@@ -43,7 +43,7 @@ print(ans)
 string1= "Hello"
 string2 = "World"
 
-print()
+print(string1 + string2)
 
 
 
