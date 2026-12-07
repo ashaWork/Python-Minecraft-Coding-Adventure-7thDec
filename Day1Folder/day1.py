@@ -77,6 +77,13 @@ addition(3,4)
 
 
 
+def Sub(num1,num2):
+    print(num1 + num2)
+
+addition(3,4)
+
+
+
 
 
 
