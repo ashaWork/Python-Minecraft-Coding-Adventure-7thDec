@@ -59,7 +59,7 @@ print("I like to eat " + food)
 def intro():
     print("meow")
 
-intro
+intro()
 
 
 
