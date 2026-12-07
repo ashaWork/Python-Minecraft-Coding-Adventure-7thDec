@@ -49,7 +49,7 @@ name = "John"
 food = "banana"
 
 print("My name is" + " " + name )
-print()
+print("I like to eat " + food)
 
 
 
