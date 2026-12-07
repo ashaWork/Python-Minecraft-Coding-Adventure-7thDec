@@ -4,8 +4,8 @@ print("hello from day1")
 
 ########################################################################
 # Task 1:
-#doxgen 
-print("Good morning, everyone") ##notes 
+ 
+print("Good morning, everyone") 
 
 print("My name: asha")
 print("im actually,--> digipen ")
