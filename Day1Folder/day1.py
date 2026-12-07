@@ -5,7 +5,7 @@ print("hello from day1")
 ########################################################################
 # Task 1:
 
-print("Good morning, everyone")
+print("Good morning, everyone") ##notes 
 
 print("My name: asha")
 print("im actually,--> digipen ")
