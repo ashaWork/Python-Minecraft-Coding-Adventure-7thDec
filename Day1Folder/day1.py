@@ -30,6 +30,7 @@ print(animal_1)
 ans = 1+1
 print(ans) 
 ans = 1-1
+print(ans) 
 ans= 1*1
 ans = 10/2 
 print(ans)
