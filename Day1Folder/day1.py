@@ -22,7 +22,7 @@ print("save it up? ")
 animal_1 = "Cat" ## string
 animal_2 = "Tiger" ## string
 animal_3 = "Lion" ## string
-print(animal)
+print(animal_1)
 
 
 
