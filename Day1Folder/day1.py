@@ -26,6 +26,7 @@ num_1 = 30 ## integer
 print(animal_1)
 print(num_1)
 animal_1 = "Dino"
+print(animal_1)
 ans = 1+1 
 ans = 1-1
 ans= 1*1
