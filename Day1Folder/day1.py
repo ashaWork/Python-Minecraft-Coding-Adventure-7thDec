@@ -26,7 +26,7 @@ num_1 = 30 ## integer
 print(animal_1)
 print(num_1)
 
-ans = 1+1
+ans = 1+1 
 ans = 1-1
 ans= 1*1
 ans = 10/2 
