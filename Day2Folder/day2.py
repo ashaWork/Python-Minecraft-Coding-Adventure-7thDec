@@ -22,7 +22,7 @@ for i in str:
 
 
 ### define a variable 
-name = "Adam"
+name = "ADAM"
 
 for i in name:
     print("Give me a " + i)
