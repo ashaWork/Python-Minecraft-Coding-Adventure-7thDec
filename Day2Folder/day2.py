@@ -20,7 +20,8 @@ for i in str:
 ### define a function 
 def function_name()
 
-### defi
+### define a variable 
+name = "Adam"
 
 
 ########################################################################
