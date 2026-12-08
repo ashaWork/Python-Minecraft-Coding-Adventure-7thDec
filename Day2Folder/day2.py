@@ -8,9 +8,9 @@ print("hello from day2")
 #     print("Hello")
 #     print(i)
 
-str = "Hello World"
-for i in str:
-    print(i)
+# str = "Hello World"
+# for i in str:
+#     print(i)
 
 
 ########################################################################
@@ -34,8 +34,8 @@ for i in str:
 ########################################################################
 # Task 3:
 
-for i in range(10):
-    print(i)
+# for i in range(10):
+#     print(i)
 
 ########################################################################
 # Task 4:
