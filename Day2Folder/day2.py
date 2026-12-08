@@ -6,6 +6,7 @@ print("hello from day2")
 # Task 1:
 for i in range(100):
     print("Hello")
+    print(i)
 
 
 
