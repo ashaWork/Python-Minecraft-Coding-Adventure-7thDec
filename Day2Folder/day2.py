@@ -18,7 +18,8 @@ for i in str:
 
 
 ### define a function 
-def function_name()
+def function_name():
+    
 
 ### define a variable 
 name = "Adam"
