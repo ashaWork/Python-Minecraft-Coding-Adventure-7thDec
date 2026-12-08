@@ -4,12 +4,13 @@ print("hello from day2")
 
 ########################################################################
 # Task 1:
-for i in range(7):
-    print("Hello")
-    print(i)
+# for i in range(7):
+#     print("Hello")
+#     print(i)
 
 str = "Hello"
-for i in s
+for i in str:
+    print(i)
 
 
 ########################################################################
