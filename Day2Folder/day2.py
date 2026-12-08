@@ -24,7 +24,8 @@ for i in str:
 ### define a variable 
 name = "Adam"
 
-for i in 
+for i in name:
+    
 
 
 ########################################################################
