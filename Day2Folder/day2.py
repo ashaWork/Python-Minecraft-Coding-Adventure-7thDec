@@ -27,6 +27,9 @@ name = "Adam"
 for i in name:
     print("Give me a " + i)
 
+print("Who is the best?")
+print(name )
+
 
 ########################################################################
 # Task 3:
