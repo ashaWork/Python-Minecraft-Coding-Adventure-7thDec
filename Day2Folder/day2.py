@@ -39,7 +39,7 @@ print("hello from day2")
 
 ########################################################################
 # Task 4:
-for i in range(5,11):
+for i in range(2,20):
     print(i)
 
 
