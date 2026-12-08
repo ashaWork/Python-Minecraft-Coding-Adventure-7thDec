@@ -17,7 +17,10 @@ for i in str:
 # Task 2:
 
 
+### define a function 
+def function_name()
 
+### defi
 
 
 ########################################################################
