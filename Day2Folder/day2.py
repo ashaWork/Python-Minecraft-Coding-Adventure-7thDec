@@ -22,13 +22,13 @@ for i in str:
 
 
 ### define a variable 
-name = "ADAM"
+# name = "ADAM"
 
-for i in name:
-    print("Give me a " + i)
+# for i in name:
+#     print("Give me a " + i)
 
-print("Who is the best?")
-print(name + "!!")
+# print("Who is the best?")
+# print(name + "!!")
 
 
 ########################################################################
