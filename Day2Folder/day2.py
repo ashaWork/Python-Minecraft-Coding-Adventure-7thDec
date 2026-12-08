@@ -8,7 +8,7 @@ print("hello from day2")
 #     print("Hello")
 #     print(i)
 
-str = "Hello"
+str = "Hello World"
 for i in str:
     print(i)
 
