@@ -62,9 +62,10 @@ print("hello from day3")
 # Task 7:
 import random
 
-num = random.randint(1,100)
+for i in range(10):
+    num = random.randint(1,100)
 
-print(num)
+    print(num)
 
 
 ########################################################################
