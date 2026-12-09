@@ -4,18 +4,18 @@ print("hello from day3")
 
 ########################################################################
 # Task 1:
-name = input("What is your name: ")
-title = input("What is the title: ")
-command = input("What is the command: ")
+# name = input("What is your name: ")
+# title = input("What is the title: ")
+# command = input("What is the command: ")
 
-print(title + " " +  name + " commands the peasants to " + command + "!")
+# print(title + " " +  name + " commands the peasants to " + command + "!")
 
 
 ########################################################################
 # Task 2:
-var1 = 50
+var1 = "50"
 var2 = 20 
-print(var1 + var2
+print(var1 + var2)
 
 
 ########################################################################
