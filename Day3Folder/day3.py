@@ -56,7 +56,7 @@ user_input = input("what is the password: ")
 if real_pw == user_input:
     print("Access granted")
 else:
-    
+    print("Access denied")
 
 ########################################################################
 # Task 7:
