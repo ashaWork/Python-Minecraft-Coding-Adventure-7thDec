@@ -15,7 +15,7 @@ print("hello from day3")
 # Task 2:
 var1 = "50"
 var2 = 20 
-print(int(var1) + var2)
+print(var1 + str(var2))
 
 
 ########################################################################
