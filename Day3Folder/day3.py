@@ -80,7 +80,7 @@ sum = (num1+num2)
 if int(user_input) == sum:
     print("You are smart")
 else: 
-    print()
+    print("Go see the principal")
 
 
 
