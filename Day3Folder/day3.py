@@ -13,22 +13,22 @@ print("hello from day3")
 
 ########################################################################
 # Task 2:
-name = "Peter" #string var
-num_pens = 20 #integer
+# name = "Peter" #string var
+# num_pens = 20 #integer
 
-name = input("Name: ")
+# name = input("Name: ")
 
 
-print(name + " bought " + str(num_pens) + " pens ")
+# print(name + " bought " + str(num_pens) + " pens ")
 
 ########################################################################
 # Task 3:
 
-num1 = input("Num1: ")
+# num1 = input("Num1: ")
 
-num2 = input("Num2: ")
+# num2 = input("Num2: ")
 
-print(num1 + "+" + num2 + "=" + str(int(num1) + int(num2)))
+# print(num1 + "+" + num2 + "=" + str(int(num1) + int(num2)))
 
 ########################################################################
 # Task 4:
