@@ -54,8 +54,9 @@ real_pw = "passme"
 user_input = input("what is the password: ")
 
 if real_pw == user_input:
-    print()
-
+    print("Access granted")
+else:
+    
 
 ########################################################################
 # Task 7:
