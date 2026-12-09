@@ -49,17 +49,19 @@ print("hello from day3")
 
 ########################################################################
 # Task 6:
-real_pw = "passme"
+# real_pw = "passme"
 
-user_input = input("what is the password: ")
+# user_input = input("what is the password: ")
 
-if real_pw == user_input:
-    print("Access granted")
-else:
-    print("Access denied")
+# if real_pw == user_input:
+#     print("Access granted")
+# else:
+#     print("Access denied")
 
 ########################################################################
 # Task 7:
+import random
+
 
 
 
