@@ -74,7 +74,7 @@ import random
 num1 = random.randint(1,10)
 num2 = random.randint(1,10)
 
-user_input = print(str(num1) + "+" + str(num2 + "=")
+user_input = print(str(num1) + "+" + str(num2) + "=")
 
 
 
