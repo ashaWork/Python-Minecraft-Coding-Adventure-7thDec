@@ -71,7 +71,7 @@ print("hello from day3")
 ########################################################################
 # Task 8:
 import random
-num1 = 
+num1 = random.randint()
 
 
 
