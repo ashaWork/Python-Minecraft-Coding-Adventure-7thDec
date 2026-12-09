@@ -60,16 +60,20 @@ print("hello from day3")
 
 ########################################################################
 # Task 7:
-import random
+# import random
 
-for i in range(10):
-    num = random.randint(1,100)
+# for i in range(10):
+#     num = random.randint(1,100)
 
-    print(num)
+#     print(num)
 
 
 ########################################################################
 # Task 8:
+import random
+num1 = 
+
+
 
 
 
